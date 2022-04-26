@@ -4,7 +4,7 @@ Specifications for audio assets, 2D visual assets, and 3D visual assets.
 
 ## Audio
 
-File format, and any concerns about size and quality.
+File format, and any concerns about size and quality.  Tools used to create and edit.
 
 ## 2D visuals
 
