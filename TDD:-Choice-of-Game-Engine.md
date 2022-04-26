@@ -1,6 +1,6 @@
 # Choice of Game Engine
 
-Details about the game engine used.
+Details about the game engine used.  Include info on the custom HTML template.
 
 Technical Design Document:
 * [Introduction](https://github.com/DiosMussolinos/GonePhishing-Unity-2021.1.18f1/wiki/Technical-Design-Document---Introduction)
