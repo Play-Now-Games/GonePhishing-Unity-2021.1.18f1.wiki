@@ -8,7 +8,7 @@ Include hardware requirements and browser requirements.
 
 ## Mobile required specs
 
-Include hardware requirements, browser requirements, and OS requirements if relevant.
+Include hardware requirements, browser requirements, and OS requirements if relevant.  Include info on screen size.
 
 Technical Design Document:
 * [Introduction](https://github.com/DiosMussolinos/GonePhishing-Unity-2021.1.18f1/wiki/Technical-Design-Document---Introduction)
