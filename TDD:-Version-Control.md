@@ -4,11 +4,21 @@ The version control for this project is done in this github repository.
 
 ## Branching
 
-How branching is being used to make version control easier.  Include diagram?
+![Diagram that displays the relationship between the main branch, the staging branch, and feature branches.](https://raw.githubusercontent.com/DiosMussolinos/GonePhishing-Unity-2021.1.18f1/main/NON-CODE%20RELATED/Documents/Technical%20Design%20Document/branching-diagram.png)
+
+The main branch is a stable branch, where the game is built.  It is updated with new changes from staging after major bugs have been found and fixed.
+
+The staging branch is where new features are combined, and where any bugs that arise from this can be identified and fixed.
+
+When a new feature needs to be added to the game, a new feature branch should be created, based on staging, so that it can be developed in isolation.  Once a feature is complete, its branch is merged into staging, and then deleted.
 
 ## Sharing scene files
 
-Scene files cannot be merged easily, so a system of duplicating scenes is used.
+Unity scene files cannot always be merged easily - for example, if one branch modifies an object in the scene, while another branch deletes that object.  So, scenes should never be directly modified by feature branches.  Instead, feature branches should create their own duplicate versions of a scene.  Then, during process of merging a feature branch back into staging, the duplicate scene is deleted, and the necessary are recreated manually in the original scene.  This avoids potential merge conflicts and allows better collaboration.
+
+## Sharing binary files
+
+Binary files, such as images and audio, cannot be merged.  Before editing any binary files, it should be made clear to the team that you will be changing these files, e.g. through Jira.  Only one team member should have ownership of a given binary file at a time.
 
 Technical Design Document:
 * [Introduction](https://github.com/DiosMussolinos/GonePhishing-Unity-2021.1.18f1/wiki/Technical-Design-Document---Introduction)
