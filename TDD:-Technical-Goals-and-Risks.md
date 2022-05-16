@@ -20,6 +20,8 @@ Desktop and mobile have very different input devices so the game must be designe
 
 Mobile devices come in a very wide spectrum of specifications and so the game's performance is a major concern on weaker devices.
 
+WebGL support for mobile devices is in an experimental state in Unity 2021.  Some aspects of the game, e.g. file types and compression, may need to be adjusted to accommodate for what WebGL mobile is able to support.
+
 ### Procedural generation
 
 Care should be taken to ensure that the procedural generation of content does not impact too greatly on performance, either framerate or memory.
