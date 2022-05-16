@@ -4,9 +4,25 @@
 
 Technical goals of the project.
 
+### WebGL target platform
+
+The game should be fully playable within a web browser on desktop and mobile devices.
+
+### Procedural generation
+
+The game should include a procedural generation system to allow game designers to provide content that can be used to generate a variety of emails.
+
 ## Risks
 
-Risks associated with working towards those goals.
+### WebGL target platform
+
+Desktop and mobile have very different input devices so the game must be designed in a way that accommodates both a mouse and keyboard and a touchscreen.
+
+Mobile devices come in a very wide spectrum of specifications and so the game's performance is a major concern on weaker devices.
+
+### Procedural generation
+
+Care should be taken to ensure that the procedural generation of content does not impact too greatly on performance, either framerate or memory.
 
 Technical Design Document:
 * [Introduction](https://github.com/DiosMussolinos/GonePhishing-Unity-2021.1.18f1/wiki/Technical-Design-Document---Introduction)
