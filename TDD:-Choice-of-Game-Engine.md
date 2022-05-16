@@ -1,6 +1,10 @@
 # Choice of Game Engine
 
-Details about the game engine used.  Include info on the custom HTML template.
+Gone Phishing is developed in Unity version 2021.1.18f1.
+
+Unity is a fully-featured, industry-standard 3D game engine, with everything needed to fully realise development of the game.  Additionally, Unity has very good multi-platform support, including the ability to export games for WebGL without compromising on quality or features.  This makes Unity an ideal game engine for this project.  2021 versions of Unity, and onward, have the best support for running WebGL games on mobile compared to older Unity versions.
+
+When building for WebGL in Unity, an HTML template must be selected as the page where the game will run.  Unity allows custom HTML templates to be created for this purpose.  Gone Phishing uses a custom HTML template based on Unity's built-in Minimal template, which has been modified to automatically resize the game window to match the size of a mobile user's display.
 
 Technical Design Document:
 * [Introduction](https://github.com/DiosMussolinos/GonePhishing-Unity-2021.1.18f1/wiki/Technical-Design-Document---Introduction)
