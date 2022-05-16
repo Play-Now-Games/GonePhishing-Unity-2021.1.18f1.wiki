@@ -4,15 +4,19 @@ Specifications for audio assets, 2D visual assets, and 3D visual assets.
 
 ## Audio
 
-File format, and any concerns about size and quality.  Tools used to create and edit.
+Audio is created and edited using Audacity.
+
+Audio formats used are .ogg and .wav.  For files where size is a concern, .ogg is preferred.
 
 ## 2D visuals
 
-Same as above
+2D art assets are created using ___ and stored in .png format.
 
 ## 3D visuals
 
-Same as above
+3D models are created using ___.  Textures are created using ___.
+
+Models are stored in .fbx format, textures are stored in .png format.
 
 Technical Design Document:
 * [Introduction](https://github.com/DiosMussolinos/GonePhishing-Unity-2021.1.18f1/wiki/Technical-Design-Document---Introduction)
