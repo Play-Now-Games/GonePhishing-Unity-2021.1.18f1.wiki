@@ -4,6 +4,8 @@ Gone Phishing targets WebGL for delivery.  It is playable on desktop and mobile 
 
 ## Desktop required specs
 
+The main requirement for running Gone Phishing is the ability to run a compatible 64-bit browser.
+
 ### Browser requirements
 
 * Mozilla Firefox: Version 53 or newer is recommended.
