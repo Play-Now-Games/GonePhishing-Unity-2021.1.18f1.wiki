@@ -2,9 +2,27 @@
 
 Guidelines for keeping a consistent code style across the project.
 
-## Variables
+## Naming
 
-E.g. how variables should be named.
+Classes should be named in Pascal case, e.g. `MyClass`.
+
+Public member variables should be named in camel case, e.g. `myMemberVariable`.  Private member variables should follow the same convention but should begin with an underscore, e.g. `_myPrivateVariable`.
+
+Properties should be named in Pascal case.
+
+## Attributes
+
+If a script is intended to appear in the Unity editor's inspector window as a component of a GameObject, attributes should be used to improve the usability of the script for game designers.
+
+Tooltip attributes should be used and written in a way that gives a user guidance on what a variable does and how it should be set.
+
+If a variable is intended to be set from the inspector window but is otherwise used in code like a private variable, it should be declared private and given a SerializeField attribute.
+
+If a variable is not intended to ever be set from the inspector window, but is otherwise treated in code like a public variable, it is preferred for the variable to be accessed through a property (e.g. by the AutoProperty syntax `public int MyInt { get; set; }`), rather than using the HideInInspector attribute.
+
+## Regions
+
+`#region` and `#endregion` should be used to break large blocks of code into sections.  Each region should have a brief descriptive label of no more than a few words.
 
 Technical Design Document:
 * [Introduction](https://github.com/DiosMussolinos/GonePhishing-Unity-2021.1.18f1/wiki/Technical-Design-Document---Introduction)
