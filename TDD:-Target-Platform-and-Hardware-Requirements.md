@@ -4,11 +4,23 @@ Gone Phishing targets WebGL for delivery.  It is playable on desktop and mobile 
 
 ## Desktop required specs
 
-Include hardware requirements and browser requirements.
+### Browser requirements
+
+* Mozilla Firefox: Version 53 or newer is recommended.
+
+* Google Chrome: Version 57 or newer is recommended.
+
+* Apple Safari: Version 11 or newer is recommended.
+
+* Microsoft Edge: Version 16 or newer is recommended.
+
+Other browsers may work but are not guaranteed to.
 
 ## Mobile required specs
 
-Include hardware requirements, browser requirements, and OS requirements if relevant.  Include info on screen size.
+### Browser requirements
+
+Gone Phishing has been tested on Chrome for Android version 101.
 
 Technical Design Document:
 * [Introduction](https://github.com/DiosMussolinos/GonePhishing-Unity-2021.1.18f1/wiki/Technical-Design-Document---Introduction)
