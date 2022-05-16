@@ -14,7 +14,7 @@ Audio formats used are .ogg and .wav.  For files where size is a concern, .ogg i
 
 ## 3D visuals
 
-3D models are created using ___.  Textures are created using ___.
+3D assets are created using Photoshop 2022, Maya 2022, and Substance Painter.
 
 Models are stored in .fbx format, textures are stored in .png format.
 
