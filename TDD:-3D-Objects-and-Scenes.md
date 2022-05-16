@@ -35,6 +35,10 @@ The first time this scene is loaded a sequence of splash screens are presented t
 ### MondayJames
 MondayJames is the primary scene it contains all the 3D assets and it is where all the gameplay takes place.
 
+The main gameplay loop of going though emails and determining whether or not they are phishing emails is accessed by clicking on the computer.
+
+When the scene loads the computer screen is black and the game timer does not increment until the first time the player clicks on the computer, this gives the player time to explore the scene. Many objects in the scene can be clicked on to bring them closer to the camera allowing the player to examine them, the player can return to the normal view by clicking on anything other than the object they are examining.
+
 
 ***
 
