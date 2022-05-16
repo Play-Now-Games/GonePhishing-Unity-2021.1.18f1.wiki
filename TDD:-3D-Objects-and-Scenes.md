@@ -33,7 +33,7 @@ InitalMenu is the first scene opened on loading the game.
 The first time this scene is loaded a sequence of splash screens are presented to the player: the PlayNowGames logo, a disclaimer, and a content warning. The player is then shown an opening menu with a single button to start the game (load the MondayJames scene). The player is immediately presented with this opening menu on subsequent loadings of this scene.
 
 ### MondayJames
-MondayJames is the primary scene, contains all the 3D assets, and is where all the gameplay takes place.
+MondayJames is the primary scene it contains all the 3D assets and it is where all the gameplay takes place.
 
 
 ***
