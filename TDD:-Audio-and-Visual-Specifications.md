@@ -10,7 +10,7 @@ Audio formats used are .ogg and .wav.  For files where size is a concern, .ogg i
 
 ## 2D visuals
 
-2D art assets are created using Photoshop 2022 and stored in .png format.
+2D art assets are created using Photoshop 2022 and Procreate, and stored in .png format.
 
 ## 3D visuals
 
