@@ -2,7 +2,28 @@
 
 ## 3D assets
 
-* List of 3D assets used in the game, split by category.
+* Interactables:
+    * Computer
+    * Notepad
+    * Newspaper
+    * Poster
+    * Thank You Card
+    * Brochure
+    * Deck of Cards
+    * Giftcard
+* Non-interactables:
+    * Desk
+    * Walls
+    * Window
+    * Fan
+    * Speakers
+    * Clock
+    * Dice
+    * Medal
+    * Phone
+    * Mouse
+    * Mug
+    * Stickynotes
 
 ## Scenes
 
