@@ -101,7 +101,7 @@ _(B = time bonus, m = initial multiplier value, t = time limit, x = time elapsed
 After the time bonus is applied a star rating from 0 to 3 is determined. Score thresholds for 1 and 2 stars are settable in the inspector with a bonus star given if the player has made zero mistakes.
 
 ### Day Timer
-Game time doesn't start until the first time the player clicked the computer. At that point, the computer script tells the DayTimer to start timing. 
+Timing doesn't start until the first time the player clicked the computer. At that point, the computer script tells the DayTimer to start timing. 
 
 Under the hood, the current time is stored simply as a float keeping track of how many seconds have passed while the timing bool was set to true. This is then converted to a number of hours and minutes for display using a timescale variable (denoting how many in-game seconds pass per real-world second) and a start time. As the in-game time can move very fast this is further rounded down to the nearest 5 minutes.
 
