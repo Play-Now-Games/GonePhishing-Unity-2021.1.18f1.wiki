@@ -26,7 +26,7 @@ The ClickManager class has a single function, GetClicks. GetClicks takes every t
 ### Email Client
 The computer screen shows a taskbar and an email client that fills the rest of the screen. This is implemented as a world space canvas.
 
-The email client has two tabs, inbox and archive, that can be switched between by clicking the buttons in the top left of the computer screen. Below these buttons is a scrollable list of emails that the player can click on to make them appear on the right side of the client. When in the inbox tab two buttons (answer and ignore) light up below the email display when an email is selected. When the player clicks either button a brief animation and a feedback sound is played and the selected email is removed from the list. 
+The email client has two tabs, inbox and archive, that can be switched between by clicking the buttons in the top left of the computer screen. Below these buttons is a scrollable list of emails that the player can click on to make them appear on the right side of the client. When in the inbox tab, two buttons (answer and ignore) light up below the email display when an email is selected. When the player clicks either button a brief animation and a feedback sound is played and the selected email is removed from the list. 
 
 If the player selects the wrong button for an email an additional email is generated and added to the list. Once the inbox is empty the game ends.
 
@@ -46,7 +46,44 @@ Emails are represented with scriptable objects that each contain the following:
 * Difficulty level
 
 ### Email Generation System
-Details about the email generation system.
+The EmailGenerator script contains an array of EmailGenerator_Scriptable (EGS) objects that represent poential sources for emails and contain the code for assembling the emails themselves. 
+
+The script has a GenerateEmail function that take whether the generated email should be phishing or real, and if phishing at what level of difficulty. The function then selects a random EGS object that can generate an email of that type, calls its GenerateEmail function and returns the result.
+
+### Email Generator Scriptable Object
+Each EmailGenerator_Scriptable (EGS) contains many arrays of potential email components for emails purporting to come from a given source. There are four types of emails that can be generated: real, easy difficulty phishing, medium difficulty phishing, and hard difficult phishing (from here on simply: real, easy, medium, and hard).
+
+When an email is generated first an email body and associated title (stored together as a struct) of the appropriate type is randomly selected. By default no body will be selected more than once but there is a boolean that allows designers to make generators that can select the same body multiple times. Each other component is then selected at random from the relevant array with some components (greeting line, signoff line, and logo) having a small chance to select from an adjacent difficulty level for phishing emails.
+
+There is an optional system designers can make use of where they can use #firstName, #lastName, #title, and #senderName in the text of greeting lines, signoff lines, and bodies and they will be replaced with the relevant component selected at generation.
+
+The designer does not need to fill in name options (first name, last name, title, sender name, sender address) for every type of email, as long as the real versions and the hard sender address are filled in the generator will just default to the next available “less fake” option (easy → medium → hard → real).
+
+Full list of inspector-modifiable values:
+* Unique generator ID
+* (Real/Hard) First name, last name, title, sender name, sender address.
+* Hard sender addresses
+* (Medium) First names, last names, titles, sender names, sender addresses.
+* (Easy) First names, last names, titles, sender names, sender addresses.
+* Real/Hard logo
+* Medium logo
+* Easy Logo
+* Real/Hard greeting lines
+* Medium greeting lines
+* Easy greeting lines
+* "ReuseBodies" boolean
+* Real email body + title
+* Hard email body + title
+* Medium email body + title
+* Easy email body + title
+* Real/Hard signoff lines
+* Medium signoff lines
+* Easy signoff lines
+* Percent chances of:
+  * Medium components in hard emails
+  * Hard components in medium emails
+  * Easy components in medium emails
+  * Medium components in easy emails
 
 ## Score and time
 
