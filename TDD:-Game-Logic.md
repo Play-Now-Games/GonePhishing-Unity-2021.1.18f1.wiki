@@ -88,6 +88,15 @@ Full list of inspector-modifiable values:
 ## Score and time
 
 ### Score System
+Each current response to an email gives a score of 100. This score is then multiplied by the ScoreSystem script by a multiplier determined by the length of the current streak of correct guesses. The multiplier is 1 by default, goes to 1.5 at two correct responses in a row, and is 2 at three or more correct responses in a row.
+
+At the end of the game, the total score is multiplied by a time bonus. The time bonus starts at a value settable in the inspector and falls towards 1 as the current time approaches the time limit according to the following formula:
+
+![Time bonus formula](https://user-images.githubusercontent.com/56042414/168894188-8424319c-0c3f-4fc7-819c-a6eb3be0a2c1.png)
+
+_(B = time bonus, m = initial multiplier value, t = time limit, x = time elapsed at game end)_
+
+After the time bonus is applied a star rating from 0 to 3 is determined. Score thresholds for 1 and 2 stars are settable in the inspector with a bonus star given if the player has made zero mistakes.
 
 ### Day Timer
 
