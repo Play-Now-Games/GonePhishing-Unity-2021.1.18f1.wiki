@@ -40,7 +40,7 @@ Emails are represented with scriptable objects that each contain the following:
 * Greeting line
 * Email body
 * Signoff line
-* Is phishing boolean
+* "IsPhishing" boolean
 * Difficulty level
 
 ### Email Generation System
