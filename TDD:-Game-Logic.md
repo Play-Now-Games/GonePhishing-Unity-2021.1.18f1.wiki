@@ -53,9 +53,9 @@ The script has a GenerateEmail function that take whether the generated email sh
 ### Email Generator Scriptable Object
 Each EmailGenerator_Scriptable (EGS) contains many arrays of potential email components for emails purporting to come from a given source. There are four types of emails that can be generated: real, easy difficulty phishing, medium difficulty phishing, and hard difficult phishing (from here on simply: real, easy, medium, and hard).
 
-When an email is generated first an email body and associated title (stored together as a struct) of the appropriate type is randomly selected. By default no body will be selected more than once but there is a boolean that allows designers to make generators that can select the same body multiple times. Each other component is then selected at random from the relevant array with some components (greeting line, signoff line, and logo) having a small chance to select from an adjacent difficulty level for phishing emails.
+When an email is generated first an email body and associated title (stored together as a struct) of the appropriate type is randomly selected. By default, no body will be selected more than once but there is a boolean that allows designers to make generators that can select the same body multiple times. Each other component is then selected at random from the relevant array with some components (greeting line, signoff line, and logo) having a small chance to select from an adjacent difficulty level for phishing emails.
 
-There is an optional system designers can make use of where they can use #firstName, #lastName, #title, and #senderName in the text of greeting lines, signoff lines, and bodies and they will be replaced with the relevant component selected at generation.
+There is an optional system designers can make use of where #firstName, #lastName, #title, and #senderName in the text of greeting lines, signoff lines, and bodies will be replaced with the relevant component selected at generation.
 
 The designer does not need to fill in name options (first name, last name, title, sender name, sender address) for every type of email, as long as the real versions and the hard sender address are filled in the generator will just default to the next available “less fake” option (easy → medium → hard → real).
 
@@ -101,8 +101,13 @@ _(B = time bonus, m = initial multiplier value, t = time limit, x = time elapsed
 After the time bonus is applied a star rating from 0 to 3 is determined. Score thresholds for 1 and 2 stars are settable in the inspector with a bonus star given if the player has made zero mistakes.
 
 ### Day Timer
+Game time doesn't start until the first time the player clicked the computer. At that point, the computer script tells the DayTimer to start timing. 
 
-How the time is displayed and how it can be adjusted by the game designer, how the score system works, how gameplay ends.
+Under the hood, the current time is stored simply as a float keeping track of how many seconds have passed while the timing bool was set to true. This is then converted to a number of hours and minutes for display using a timescale variable (denoting how many in-game seconds pass per real-world second) and a start time. As the in-game time can move very fast this is further rounded down to the nearest 5 minutes.
+
+The start time, timescale, minutes interval to round down to, and time limit (in real-world seconds) are all configurable in the inspector.
+
+When the time limit is reached the game ends.
 
 ***
 
