@@ -26,7 +26,9 @@ The ClickManager class has a single function, GetClicks. GetClicks takes every t
 ### Email Client
 The computer screen shows a taskbar and an email client that fills the rest of the screen. This is implemented as a world space canvas.
 
-The email client has two tabs, inbox and archive, that can be switched between by clicking the buttons in the top left of the computer screen. Below these buttons is a scrollable list of emails that the player can click on to make them appear on the right side of the client. When in the inbox tab two buttons (answer and ignore) light up below the email display when an email is selected. When the player clicks either button a brief animation and a feedback sound is played and the selected email is removed from the list.
+The email client has two tabs, inbox and archive, that can be switched between by clicking the buttons in the top left of the computer screen. Below these buttons is a scrollable list of emails that the player can click on to make them appear on the right side of the client. When in the inbox tab two buttons (answer and ignore) light up below the email display when an email is selected. When the player clicks either button a brief animation and a feedback sound is played and the selected email is removed from the list. 
+
+If the player selects the wrong button for an email an additional email is generated and added to the list. Once the inbox is empty the game ends.
 
 The emails in the archive tab are fully constructed by the designers and act purely as hints. Emails in the inbox tab are generated at runtime (see below).
 
