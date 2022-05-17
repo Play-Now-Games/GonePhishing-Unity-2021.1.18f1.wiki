@@ -1,8 +1,22 @@
 # Features
 
-A list of features to be implemented in the game.
+A list of features, partially derived from the Game Design Document.
 
-* (Features go here)
+* First person
+* Game world
+  * Computer game object
+    * Functional email client
+  * Other interactable game objects
+  * Static game objects
+* Emails
+  * Email generation system
+  * Varied difficulty levels for phishing emails
+* Web build
+* Audio and sound effects
+* Score system
+* Time limit
+* Opening scene
+
 
 ***
 
