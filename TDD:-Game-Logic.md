@@ -4,7 +4,7 @@ This page details various systems that implement the gameplay.
 
 ## 3D environment
 
-The top game object in the main unity scene is the Character/Camera which has a standard unity camera component and most of the core gameplay scripts.
+The top game object in the main unity scene is the Character/Camera, which has a standard unity camera component and most of the core gameplay scripts.
 
 ### Camera
 The Camera controls are managed through the FirstPersonController script. The state of the player is tracked with a state enum with possible states that include free camera, locked camera, and states for transitioning between those states.
@@ -47,6 +47,10 @@ Emails are represented with scriptable objects that each contain the following:
 Details about the email generation system.
 
 ## Score and time
+
+### Score System
+
+### Day Timer
 
 How the time is displayed and how it can be adjusted by the game designer, how the score system works, how gameplay ends.
 
