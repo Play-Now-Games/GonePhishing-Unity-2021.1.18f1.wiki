@@ -46,9 +46,9 @@ Emails are represented with scriptable objects that each contain the following:
 * Difficulty level
 
 ### Email Generation System
-The EmailGenerator script contains an array of EmailGenerator_Scriptable (EGS) objects that represent poential sources for emails and contain the code for assembling the emails themselves. 
+The EmailGenerator script contains an array of EmailGenerator_Scriptable (EGS) objects that represent potential sources for emails and contain the code for assembling the emails themselves. 
 
-The script has a GenerateEmail function that take whether the generated email should be phishing or real, and if phishing at what level of difficulty. The function then selects a random EGS object that can generate an email of that type, calls its GenerateEmail function and returns the result.
+The script has a GenerateEmail function that takes whether the generated email should be phishing or real, and if phishing at what level of difficulty. The function then selects a random EGS object that can generate an email of that type, calls its GenerateEmail function and returns the result.
 
 ### Email Generator Scriptable Object
 Each EmailGenerator_Scriptable (EGS) contains many arrays of potential email components for emails purporting to come from a given source. There are four types of emails that can be generated: real, easy difficulty phishing, medium difficulty phishing, and hard difficult phishing (from here on simply: real, easy, medium, and hard).
