@@ -20,14 +20,16 @@ Unity scene files cannot always be merged easily - for example, if one branch mo
 
 Binary files, such as images and audio, cannot be merged.  Before editing any binary files, it should be made clear to the team that you will be changing these files, e.g. through Jira.  Only one team member should have ownership of a given binary file at a time.
 
+***
+
 Technical Design Document:
-* [Introduction](https://github.com/DiosMussolinos/GonePhishing-Unity-2021.1.18f1/wiki/Technical-Design-Document---Introduction)
-* [Features](https://github.com/DiosMussolinos/GonePhishing-Unity-2021.1.18f1/wiki/TDD:-Features)
-* [Technical Goals and Risks](https://github.com/DiosMussolinos/GonePhishing-Unity-2021.1.18f1/wiki/TDD:-Technical-Goals-and-Risks)
-* [Code Style Guidelines](https://github.com/DiosMussolinos/GonePhishing-Unity-2021.1.18f1/wiki/TDD:-Code-Style-Guidelines)
-* [Choice of Game Engine](https://github.com/DiosMussolinos/GonePhishing-Unity-2021.1.18f1/wiki/TDD:-Choice-of-Game-Engine)
+* [Introduction](https://github.com/Play-Now-Games/GonePhishing-Unity-2021.1.18f1/wiki/Technical-Design-Document---Introduction)
+* [Features](https://github.com/Play-Now-Games/GonePhishing-Unity-2021.1.18f1/wiki/TDD:-Features)
+* [Technical Goals and Risks](https://github.com/Play-Now-Games/GonePhishing-Unity-2021.1.18f1/wiki/TDD:-Technical-Goals-and-Risks)
+* [Code Style Guidelines](https://github.com/Play-Now-Games/GonePhishing-Unity-2021.1.18f1/wiki/TDD:-Code-Style-Guidelines)
+* [Choice of Game Engine](https://github.com/Play-Now-Games/GonePhishing-Unity-2021.1.18f1/wiki/TDD:-Choice-of-Game-Engine)
 * Version Control (this page)
-* [3D Objects and Scenes](https://github.com/DiosMussolinos/GonePhishing-Unity-2021.1.18f1/wiki/TDD:-3D-Objects-and-Scenes)
-* [Game Logic](https://github.com/DiosMussolinos/GonePhishing-Unity-2021.1.18f1/wiki/TDD:-Game-Logic)
-* [Audio and Visual Specifications](https://github.com/DiosMussolinos/GonePhishing-Unity-2021.1.18f1/wiki/TDD:-Audio-and-Visual-Specifications)
-* [Target Platform and Hardware Requirements](https://github.com/DiosMussolinos/GonePhishing-Unity-2021.1.18f1/wiki/TDD:-Target-Platform-and-Hardware-Requirements)
+* [3D Objects and Scenes](https://github.com/Play-Now-Games/GonePhishing-Unity-2021.1.18f1/wiki/TDD:-3D-Objects-and-Scenes)
+* [Game Logic](https://github.com/Play-Now-Games/GonePhishing-Unity-2021.1.18f1/wiki/TDD:-Game-Logic)
+* [Audio and Visual Specifications](https://github.com/Play-Now-Games/GonePhishing-Unity-2021.1.18f1/wiki/TDD:-Audio-and-Visual-Specifications)
+* [Target Platform and Hardware Requirements](https://github.com/Play-Now-Games/GonePhishing-Unity-2021.1.18f1/wiki/TDD:-Target-Platform-and-Hardware-Requirements)
